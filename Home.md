@@ -9,4 +9,4 @@
 
 ## Does EV3 motors enqueue commands?
 
-What happens when immediately after `motor.on_for_rotations(100, 1)` I send another `motor.on_for_rotations(100, 1)`? What's a result?
+What happens when immediately after `motor.on_for_rotations(100, 1, True, False)` I send another `motor.on_for_rotations(100, 1, True, False)`? What's a result?
